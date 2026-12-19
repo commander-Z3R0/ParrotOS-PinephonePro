@@ -34,7 +34,7 @@ actions:
       - pkexec
       - sound-theme-phosh
       - ssh
-      - webext-ublock-origin-firefox
+#      - webext-ublock-origin-firefox
 
   - action: run
     description: Disable getty in the Phosh environment
