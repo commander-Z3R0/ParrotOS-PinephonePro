@@ -1,5 +1,7 @@
 # Parrot OS for PinePhone Pro
 
+[![Build ParrotOS PinePhone Pro](https://github.com/commander-Z3R0/ParrotOS-PinephonePro/actions/workflows/release.yml/badge.svg)](https://github.com/commander-Z3R0/ParrotOS-PinephonePro/actions/workflows/release.yml)
+
 **ParrotOS for PinePhone Pro** is a privacy-focused and lightweight Linux distribution based on **Debian**, tailored specifically for the **PinePhone Pro** mobile device.
 This build is optimized for ARM architecture, providing a secure and minimal environment with essential tools for security, development, and privacy.
 
